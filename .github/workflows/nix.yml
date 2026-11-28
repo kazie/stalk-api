@@ -28,7 +28,7 @@ jobs:
 
     - name: Install Nix
       if: steps.changes.outputs.nix == 'true' || github.event_name == 'push'
-      uses: cachix/install-nix-action@v31
+      uses: cachix/install-nix-action@v32
 
     - name: Build dev shell
       if: steps.changes.outputs.nix == 'true' || github.event_name == 'push'
