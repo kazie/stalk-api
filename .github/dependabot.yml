@@ -4,6 +4,10 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # Also update indirect (transitive) dependencies, not only those the manifest names: the whole lockfile
+    # stays current, security fixes included.
+    allow:
+      - dependency-type: "all"
     open-pull-requests-limit: 10
     groups:
       # utoipa-swagger-ui/utoipa-rapidoc share utoipa's OpenApi type, so they must move in lockstep.
